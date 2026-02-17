@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Profile</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 40px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            width: 60%;
+        }
+        img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            display: block;
+            margin: auto;
+        }
+        table {
+            border-collapse: collapse;
+            width: 50%;
+            margin-top: 20px;
+        }
+        table, th, td {
+            border: 1px solid black;
+        }
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: green;
+            color: white;
+        }
+        video {
+            margin-top: 20px;
+        }
+        a {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px;
+            background: blue;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        a:hover {
+            background: darkblue;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Student Profile</h1>
+
+    <!-- Photo -->
+    <img src="image.jpeg" alt="My Photo">
+
+    <!-- Details -->
+    <p><strong>Name:</strong> Bhalashingam S</p>
+     <p><strong>Reg:</strong> 711523BEC015</p>
+    <p><strong>Department:</strong> ECE</p>
+
+    <!-- CGPA Table -->
+    <h2>Semester CGPA</h2>
+    <table>
+        <tr>
+            <th>Semester</th>
+            <th>CGPA</th>
+        </tr>
+        <tr><td>Sem 1</td><td>6.64</td></tr>
+        <tr><td>Sem 2</td><td>6.84</td></tr>
+        <tr><td>Sem 3</td><td>6.98</td></tr>
+        <tr><td>Sem 4</td><td>7.28</td></tr>
+    </table>
+
+    <!-- Video -->
+    <h2>Self Introduction Video</h2>
+    <video width="400" controls>
+        <source src="intro.mp4" type="video/mp4">
+    </video>
+
+    <!-- Resume -->
+    <h2>My Resume</h2>
+    <a href="BHALA SHINGAM-RESUME.pdf" target="_blank">View My Resume</a>
+
+</div>
+
+</body>
+</html>
